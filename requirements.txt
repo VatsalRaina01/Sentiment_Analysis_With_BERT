@@ -1,0 +1,13 @@
+tensorflow>=2.10.0
+transformers
+torch
+textblob
+pandas
+numpy
+scikit-learn
+fastapi
+uvicorn
+pydantic
+pickle-mixin
+pytest
+python-multipart
